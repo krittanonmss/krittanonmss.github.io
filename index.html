@@ -2,263 +2,384 @@
 <html lang="en" class="scroll-smooth" id="html-root">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Krittanon Museesut - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Krittanon Museesut (กฤตานน มุสีสุทธิ์), ERP developer behind MODUERP. รับออกแบบและพัฒนาระบบ ERP ตามโจทย์ธุรกิจ ทั้ง MODUERP และ Custom ERP.">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Krittanon Museesut">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:title" content="Krittanon Museesut | MODUERP &amp; Custom ERP Developer">
+  <meta property="og:description" content="Krittanon Museesut (กฤตานน มุสีสุทธิ์), ERP developer behind MODUERP. รับออกแบบและพัฒนาระบบ ERP ตามโจทย์ธุรกิจ ทั้ง MODUERP และ Custom ERP.">
+  <meta property="og:url" content="https://krittanonmss.site/">
+  <meta property="og:image" content="https://krittanonmss.site/project/img/krittanon.jpg">
+  <meta property="og:image:alt" content="Krittanon Museesut">
+  <link rel="canonical" href="https://krittanonmss.site/">
+  <title>Krittanon Museesut (กฤตานน) | ERP Developer &amp; Custom ERP</title>
 
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@id": "https://krittanonmss.site/#profile",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://krittanonmss.site/#person",
+        "name": "Krittanon Museesut",
+        "givenName": "Krittanon",
+        "familyName": "Museesut",
+        "sameAs": [
+          "https://github.com/krittanonmss",
+          "https://www.linkedin.com/in/krittanon-museesut-7945a4311/"
+        ],
+        "knowsAbout": [
+          "ERP development",
+          "Custom ERP",
+          "MODUERP",
+          "Full-stack web development",
+          "Backend APIs",
+          "Server deployment"
+        ],
+        "image": "https://krittanonmss.site/project/img/krittanon.jpg",
+        "url": "https://krittanonmss.site/",
+        "alternateName": [
+          "กฤตานน มุสีสุทธิ์",
+          "krittanonmss"
+        ],
+        "jobTitle": "ERP & Full-stack Developer",
+        "description": "ERP developer working on MODUERP and custom ERP systems for businesses."
+      },
+      "url": "https://krittanonmss.site/",
+      "name": "Krittanon Museesut (กฤตานน) | ERP Developer & Custom ERP",
+      "description": "Krittanon Museesut (กฤตานน มุสีสุทธิ์), ERP developer behind MODUERP. รับออกแบบและพัฒนาระบบ ERP ตามโจทย์ธุรกิจ ทั้ง MODUERP และ Custom ERP.",
+      "inLanguage": [
+        "en",
+        "th"
+      ]
+    }
+  </script>
+
+  <link rel="stylesheet" href="fonts/noto-sans-thai/fonts.css">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class'
     };
   </script>
-  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="css/showcase.css?v=20">
+  <script src="js/projects.js?v=16" defer></script>
+  <script src="js/script.js?v=22" defer></script>
+  <script src="js/showcase.js?v=4" defer></script>
 </head>
 
 <body class="bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
 
-  <nav class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/80">
-    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
-      <div class="text-xl font-bold tracking-tight text-slate-950 dark:text-white">
-        Krittanonmss
+  <nav class="site-nav" aria-label="Main navigation" data-i18n-label="nav.label">
+    <div class="scene-inner site-nav-inner">
+      <a href="#introduction" class="site-nav-brand">Krittanonmss</a>
+      <div class="site-nav-links">
+        <a class="site-nav-link" href="#introduction" data-i18n="nav.home" aria-current="location">Home</a>
+        <a class="site-nav-link" href="#showcase" data-i18n="nav.projects">Projects</a>
+        <a class="site-nav-link" href="#skills" data-i18n="nav.skills">Skills</a>
+        <a class="site-nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
       </div>
-
-      <div class="flex flex-wrap gap-2 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#introduction" data-i18n="nav.home" class="rounded-full px-4 py-2 transition hover:bg-slate-100 hover:text-slate-950 dark:hover:bg-white/10 dark:hover:text-white">Home</a>
-        <a href="#skills" data-i18n="nav.skills" class="rounded-full px-4 py-2 transition hover:bg-slate-100 hover:text-slate-950 dark:hover:bg-white/10 dark:hover:text-white">Skills</a>
-        <a href="#projects" data-i18n="nav.projects" class="rounded-full px-4 py-2 transition hover:bg-slate-100 hover:text-slate-950 dark:hover:bg-white/10 dark:hover:text-white">Projects</a>
-        <a href="#contact" data-i18n="nav.contact" class="rounded-full px-4 py-2 transition hover:bg-slate-100 hover:text-slate-950 dark:hover:bg-white/10 dark:hover:text-white">Contact</a>
-      </div>
-
-      <div class="flex items-center gap-2">
+      <div class="site-nav-actions">
         <button
           id="theme-toggle"
           type="button"
-          aria-label="Toggle theme"
-          class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white p-2.5 text-slate-700 transition hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
+          aria-label="Toggle dark mode"
+          data-i18n-label="nav.theme"
+          aria-pressed="false"
+          class="site-nav-theme"
         >
-          <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m8-9h1M3 12H2m15.364 6.364.707.707M5.636 5.636l-.707-.707m12.728 0-.707.707M5.636 18.364l-.707.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
           </svg>
 
-          <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 1012 21a9.003 9.003 0 008.354-5.646z" />
+          <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M 9 4 A 8.5 8.5 0 1 0 20 15 A 8.5 8.5 0 0 1 9 4 Z" />
           </svg>
         </button>
-
-        <button
-          type="button"
-          class="language-button rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
-          data-language="th"
-        >
-          TH
-        </button>
-
-        <button
-          type="button"
-          class="language-button rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
-          data-language="en"
-        >
-          EN
-        </button>
+        <div class="site-nav-languages" role="group" aria-label="Language" data-i18n-label="nav.language">
+          <button class="language-button" type="button" lang="th" data-language="th" aria-pressed="false">TH</button>
+          <button class="language-button" type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+        </div>
       </div>
     </div>
   </nav>
 
   <main>
-    <section id="introduction" class="relative overflow-hidden px-4 py-24">
-      <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top,#dbeafe,transparent_35%),radial-gradient(circle_at_bottom_right,#e0e7ff,transparent_30%)] dark:bg-[radial-gradient(circle_at_top,#1e3a8a55,transparent_35%),radial-gradient(circle_at_bottom_right,#4f46e555,transparent_30%)]"></div>
-
-      <div class="mx-auto max-w-6xl">
-        <div class="mx-auto max-w-3xl rounded-3xl border border-slate-200 bg-white/75 p-8 text-center shadow-xl shadow-slate-200/60 backdrop-blur dark:border-white/10 dark:bg-white/[0.04] dark:shadow-slate-950/40 sm:p-12">
-          <img src="project/img/krittanon.jpg" alt="Krittanon Museesut" class="mx-auto mb-6 h-40 w-40 rounded-full border-4 border-white object-cover shadow-xl dark:border-white/10">
-
-          <p data-i18n="hero.badge" class="mb-3 text-sm font-semibold uppercase tracking-[0.28em] text-blue-600 dark:text-blue-300">Portfolio</p>
-
-          <h1 data-i18n="hero.name" class="text-4xl font-bold tracking-tight text-slate-950 dark:text-white sm:text-5xl">
-            Krittanon Museesut
-          </h1>
-
-          <p data-i18n="hero.role" class="mt-4 text-lg font-medium text-slate-600 dark:text-slate-300">
-            Computer Science Student @ Kasetsart University
-          </p>
-
-          <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">
-            <button
-              id="view-projects-button"
-              type="button"
-              data-i18n="hero.viewProjects"
-              class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-slate-300/70 transition hover:-translate-y-0.5 hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:shadow-slate-950/40 dark:hover:bg-slate-200"
-            >
-              View Projects
-            </button>
-            <a href="resume/krittanon_resume_TH.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.resume" class="inline-flex items-center justify-center gap-2 rounded-2xl border border-blue-200 bg-blue-50 px-6 py-3 text-sm font-semibold text-blue-700 shadow-sm transition hover:-translate-y-0.5 hover:bg-blue-100 dark:border-blue-400/20 dark:bg-blue-400/10 dark:text-blue-300 dark:hover:bg-blue-400/20">View Resume (PDF)</a>
-
-
-            <button
-              id="github-button"
-              type="button"
-              class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
-            >
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-              </svg>
-              <span data-i18n="hero.github">GitHub</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="px-4 py-20">
-      <div class="mx-auto max-w-6xl">
-        <div class="mb-12 text-center">
-          <p data-i18n="skills.badge" class="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600 dark:text-blue-300">Skills</p>
-          <h2 data-i18n="skills.title" class="mt-3 text-3xl font-bold tracking-tight text-slate-950 dark:text-white sm:text-4xl">
-            Skills & Technologies
-          </h2>
-        </div>
-
-        <div class="space-y-6">
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.programming" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Programming Languages</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              <div class="skill-item"><img src="icon/tech/php-original.svg" alt="PHP Logo"><span>PHP</span></div>
-              <div class="skill-item"><img src="icon/tech/javascript-original.svg" alt="JavaScript Logo"><span>JavaScript</span></div>
-              <div class="skill-item"><img src="icon/tech/mysql-original.svg" alt="SQL Logo"><span>SQL</span></div>
-              <div class="skill-item"><img src="icon/tech/python-original.svg" alt="Python Logo"><span>Python</span></div>
-              <div class="skill-item"><img src="icon/tech/java-original.svg" alt="Java Logo"><span>Java</span></div>
-              <div class="skill-item"><img src="icon/tech/typescript-original.svg" alt="TypeScript logo" loading="lazy"><span>TypeScript</span></div>
-              <div class="skill-item"><img src="icon/tech/c-original.svg" alt="C logo" loading="lazy"><span>C</span></div>
-              <div class="skill-item"><img src="icon/tech/css3-original.svg" alt="CSS logo" loading="lazy"><span>CSS</span></div>
-            </div>
-          </div>
-
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.tools" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Tools & Collaboration</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-              <div class="skill-item"><img src="icon/tech/git-original.svg" alt="Git Logo"><span>Git</span></div>
-              <div class="skill-item"><img src="icon/tech/github-original.svg" alt="GitHub Logo"><span>GitHub</span></div>
-              <div class="skill-item"><img src="icon/tech/linux-original.svg" alt="Linux Logo"><span>Linux CLI</span></div>
-              <div class="skill-item"><img src="icon/tech/notion-original.svg" alt="Notion Logo"><span>Notion</span></div>
-              <div class="skill-item"><img src="icon/tech/jira-original.svg" alt="Jira Logo"><span>Jira</span></div>
-              <div class="skill-item"><img src="icon/tech/vscode-original.svg" alt="VS Code logo" loading="lazy"><span>VS Code</span></div>
-              <div class="skill-item"><img src="icon/tech/npm-original-wordmark.svg" alt="npm logo" loading="lazy"><span>npm</span></div>
-              <div class="skill-item"><img src="icon/tech/composer-original.svg" alt="Composer logo" loading="lazy"><span>Composer</span></div>
-              <div class="skill-item"><img src="icon/tech/vite-original.svg" alt="Vite logo" loading="lazy"><span>Vite</span></div>
-              <div class="skill-item"><img src="icon/tech/webpack-original.svg" alt="Webpack logo" loading="lazy"><span>Webpack</span></div>
-            </div>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">XAMPP</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Laravel Artisan</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Tinker</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Pail</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">phpMyAdmin</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">ts-node</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">tsx</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Requirements Gathering</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Workflow Design</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">API Contract</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">COCOMO II</span></div>
-          </div>
-
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.frameworks" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Frameworks & Technologies</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-              <div class="skill-item"><img src="icon/tech/laravel-original.svg" alt="Laravel Logo"><span>Laravel</span></div>
-              <div class="skill-item"><img src="icon/tech/react-original.svg" alt="React Logo"><span>React</span></div>
-              <div class="skill-item"><img src="icon/tech/nodejs-original.svg" alt="Node.js Logo"><span>Node.js</span></div>
-              <div class="skill-item"><img src="icon/tech/mysql-original.svg" alt="MySQL Logo"><span>MySQL</span></div>
-              <div class="skill-item"><img src="icon/tailwind.png" alt="TailwindCSS Logo"><span>TailwindCSS</span></div>
-              <div class="skill-item"><img src="icon/tech/html5-original.svg" alt="HTML Logo"><span>HTML</span></div>
-              <div class="skill-item"><img src="icon/tech/cloudflare-original.svg" alt="Cloudflare Logo"><span>Cloudflare</span></div>
-              <div class="skill-item"><img src="icon/tech/azure-plain.svg" alt="Azure Logo"><span>Azure</span></div>
-              <div class="skill-item"><img src="icon/tech/nextjs-original.svg" alt="Next.js logo" loading="lazy"><span>Next.js</span></div>
-              <div class="skill-item"><img src="icon/tech/nestjs-original.svg" alt="NestJS logo" loading="lazy"><span>NestJS</span></div>
-              <div class="skill-item"><img src="icon/tech/laravel-original.svg" alt="Blade logo" loading="lazy"><span>Blade</span></div>
-              <div class="skill-item"><img src="icon/tech/axios-plain.svg" alt="Axios logo" loading="lazy"><span>Axios</span></div>
-              <div class="skill-item"><img src="icon/tech/rxjs-original.svg" alt="RxJS logo" loading="lazy"><span>RxJS</span></div>
-            </div>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">REST API</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">OpenAPI</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Swagger</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Stoplight Prism</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">LINE Messaging API</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Webhooks</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">TMD API</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Tesseract.js</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Sharp</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">jsQR</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">QRCode</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Dompdf</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">PDF Export</span></div>
-          </div>
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.data" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Databases & Data</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              <div class="skill-item"><img src="icon/tech/postgresql-original.svg" alt="PostgreSQL logo" loading="lazy"><span>PostgreSQL</span></div>
-              <div class="skill-item"><img src="icon/tech/sqlite-original.svg" alt="SQLite logo" loading="lazy"><span>SQLite</span></div>
-              <div class="skill-item"><img src="icon/tech/supabase-original.svg" alt="Supabase logo" loading="lazy"><span>Supabase</span></div>
-              <div class="skill-item"><img src="icon/tech/json-original.svg" alt="JSON logo" loading="lazy"><span>JSON</span></div>
-            </div>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">MySQL</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Express DBF</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">XML</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">CSV</span></div>
-          </div>
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.testing" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Testing & Code Quality</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              <div class="skill-item"><img src="icon/tech/jest-plain.svg" alt="Jest logo" loading="lazy"><span>Jest</span></div>
-              <div class="skill-item"><img src="icon/tech/php-original.svg" alt="PHPUnit logo" loading="lazy"><span>PHP / PHPUnit</span></div>
-              <div class="skill-item"><img src="icon/tech/k6-original.svg" alt="Grafana k6 logo" loading="lazy"><span>Grafana k6</span></div>
-              <div class="skill-item"><img src="icon/tech/eslint-original.svg" alt="ESLint logo" loading="lazy"><span>ESLint</span></div>
-              <div class="skill-item"><img src="icon/tech/sonarqube-original.svg" alt="SonarQube logo" loading="lazy"><span>SonarQube</span></div>
-            </div>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Prettier</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Stryker Mutator</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Mockery</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">SonarScanner</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Unit / Integration Testing</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Test Coverage</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Load Testing</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Mutation Testing</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Laravel Pint</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">TypeScript Type Checking</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Zod</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">class-validator</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">class-transformer</span></div>
-          </div>
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <h3 data-i18n="skills.deploy" class="mb-5 text-lg font-bold text-slate-950 dark:text-white">Deployment & Servers</h3>
-            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              <div class="skill-item"><img src="icon/tech/docker-original.svg" alt="Docker logo" loading="lazy"><span>Docker</span></div>
-              <div class="skill-item"><img src="icon/tech/vercel-original.svg" alt="Vercel logo" loading="lazy"><span>Vercel</span></div>
-              <div class="skill-item"><img src="icon/tech/windows11-original.svg" alt="Windows Server logo" loading="lazy"><span>Windows Server</span></div>
-              <div class="skill-item"><img src="icon/tech/powershell-original.svg" alt="PowerShell logo" loading="lazy"><span>PowerShell</span></div>
-            </div>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Docker Compose</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">IIS</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">FastCGI</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">HTTPS / SSL</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Database Backup</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Queue Workers</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">Scheduler / Cron</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="px-4 py-20">
-      <div class="mx-auto max-w-6xl">
-        <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <section id="introduction" class="creator-reveal" aria-labelledby="profile-title">
+      <div class="creator-stage scene-inner" data-reveal-stage>
+        <div class="creator-profile">
+          <img class="creator-photo" src="project/img/krittanon.jpg" width="828" height="1472" alt="Krittanon Museesut">
           <div>
-            <p data-i18n="projects.badge" class="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600 dark:text-blue-300">Projects</p>
-            <h2 data-i18n="projects.title" class="mt-3 text-3xl font-bold tracking-tight text-slate-950 dark:text-white sm:text-4xl">
-              Featured Projects
-            </h2>
-          </div>
-
-          <div class="flex gap-2">
-            <button type="button" class="carousel-btn prev rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-700 shadow-sm transition hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15">
-              &lt;
-            </button>
-            <button type="button" class="carousel-btn next rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-700 shadow-sm transition hover:bg-slate-100 dark:border-white/10 dark:bg-white/10 dark:text-white dark:hover:bg-white/15">
-              &gt;
-            </button>
+            <p class="creator-role" data-i18n="hero.role">ERP &amp; Full-stack Developer · Computer Science, Kasetsart University</p>
+            <h1 id="profile-title" class="section-display" data-i18n="hero.name">Krittanon Museesut</h1>
+            <p class="creator-alias">
+              <span lang="th">กฤตานน มุสีสุทธิ์</span>
+              <span lang="en">Krittanon Museesut</span>
+            </p>
+            <p class="creator-copy" data-i18n="hero.summary">I design and build modular and custom ERP systems, web apps, and back-office tools, and deploy them to servers.</p>
+            <div class="scene-actions">
+              <a class="scene-button scene-button-primary" href="resume/krittanon_resume_TH.pdf" data-i18n="hero.resume">View Resume (PDF)</a>
+              <a class="scene-button" href="#contact" data-i18n="nav.contact">Contact</a>
+              <a class="scene-button" href="#other-projects" data-i18n="projects.openArchive">Open the project archive</a>
+              <a class="scene-button" href="https://github.com/krittanonmss">GitHub</a>
+            </div>
           </div>
         </div>
-
-        <div id="projects-container" class="flex items-stretch cursor-grab gap-5 overflow-x-auto pb-4 [scrollbar-width:none] active:cursor-grabbing [&::-webkit-scrollbar]:hidden"></div>
+        <div class="creator-montage" aria-hidden="true">
+          <img class="creator-stockroom" src="project/img/stockroom-available-stock.webp" alt="" width="1280" height="950" loading="lazy">
+          <img class="creator-modu" src="project/img/moduerp-desktop-stock.webp" alt="" width="1120" height="940" loading="lazy">
+          <img class="creator-jod" src="project/img/jod-jai-chat.webp" alt="" width="360" height="700" loading="lazy">
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="px-4 py-20">
-      <div class="mx-auto max-w-3xl rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.04] sm:p-10">
-        <p data-i18n="contact.badge" class="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600 dark:text-blue-300">Contact</p>
-        <h2 data-i18n="contact.title" class="mt-3 text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
-          Get In Touch
-        </h2>
-        <p data-i18n="contact.subtitle" class="mt-3 text-slate-500 dark:text-slate-400">
-          Feel free to reach out for collaborations or just a friendly chat
-        </p>
-
-        <div class="mt-8 space-y-3 text-sm">
-          <p><span data-i18n="contact.email">Email</span>: <a class="font-medium text-blue-600 hover:underline dark:text-blue-300" href="mailto:krittanon.mss@gmail.com">krittanon.mss@gmail.com</a></p>
-          <p><span data-i18n="contact.phone">Phone</span>: <a class="font-medium text-blue-600 hover:underline dark:text-blue-300" href="tel:+66800010240">(+66) 80 001 0240</a></p>
+    <section id="showcase" class="portfolio-stage" aria-labelledby="showcase-title">
+      <div class="stage-inner">
+        <div class="stage-heading" data-reveal="heading">
+          <p class="stage-kicker">MODUERP</p>
+          <h2 id="showcase-title" data-i18n="showcase.title">Scan it in. See stock update.</h2>
+          <p data-i18n="showcase.copy">MODU is a modular ERP. The demo shows one workflow from its warehouse module, from PDA scan to desktop stock balance.</p>
+          <div class="scene-actions">
+            <button class="scene-button scene-button-primary" type="button" id="receipt" disabled data-i18n="showcase.receive">Receive 12 units</button>
+            <button class="scene-button" type="button" id="receipt-reset" disabled data-i18n="showcase.reset">Reset</button>
+            <a class="scene-button" href="resume/krittanon_resume_TH.pdf" data-i18n="hero.resume">View Resume (PDF)</a>
+          </div>
+          <small class="stock-demo-label" data-i18n="showcase.demo">Interactive demo · Sample data</small>
+          <p class="exhibit-stack">Laravel · Livewire · PostgreSQL · PDA</p>
         </div>
 
-        <div class="mt-8 flex justify-center gap-3">
-          <a href="https://www.instagram.com/krittanon_m/" target="_blank" rel="noopener noreferrer" class="social-icon">
-            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram">
+        <div id="stock-stage" class="stock-stage">
+          <div class="stock-devices">
+            <figure class="stock-desktop" data-reveal="screen">
+              <a href="project/img/moduerp-desktop-stock.webp">
+                <img src="project/img/moduerp-desktop-stock.webp" width="1120" height="940" alt="MODUERP desktop warehouse screen" data-i18n-alt="showcase.desktopAlt">
+              </a>
+              <figcaption class="stock-desktop-readout">
+                <div><strong>DEMO-001</strong><small data-i18n="showcase.product">Cardboard box, M</small></div>
+                <div><small data-i18n="showcase.onHand">On hand</small><strong id="stock-total">120</strong></div>
+                <div><small data-i18n="showcase.available">Available</small><strong id="available-total">96</strong></div>
+              </figcaption>
+            </figure>
+            <figure class="stock-pda" data-reveal="phone" data-reveal-delay="1">
+              <a href="project/img/moduerp-pda-stock.webp">
+                <img src="project/img/moduerp-pda-stock.webp" width="420" height="860" alt="MODUERP warehouse PDA screen" data-i18n-alt="showcase.pdaAlt">
+              </a>
+              <figcaption id="receipt-status" class="receipt-status" role="status">
+                <span data-stock-ready data-i18n="showcase.ready">PDA ready</span>
+                <span data-stock-received data-i18n="showcase.received" hidden>Received +12</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="projects" class="scroll-mt-28">
+      <section id="stockroom" class="project-scene stockroom-scene" aria-labelledby="stockroom-title">
+        <div class="scene-inner">
+          <div class="stockroom-copy">
+            <p class="stage-kicker">Stockroom · Custom for you</p>
+            <h2 id="stockroom-title" data-reveal="heading" data-i18n="showcase.stockroomTitle">What can we actually sell?</h2>
+            <p class="scene-copy" data-i18n="showcase.stockroomCopy">Read stock from Express DBF, account for reservations and open sales orders, and see what’s available to sell.</p>
+            <p class="exhibit-stack">Laravel · SQLite · Express DBF · IIS</p>
+            <dl class="stock-equation" data-reveal="sequence">
+              <div><dt data-i18n="showcase.onHand">On hand</dt><dd>120</dd></div>
+              <div><dt data-i18n="showcase.reserved">Express reservations</dt><dd>−18</dd></div>
+              <div><dt data-i18n="showcase.pending">Open sales orders</dt><dd>−6</dd></div>
+              <div><dt data-i18n="showcase.sellable">Available to sell</dt><dd>96</dd></div>
+            </dl>
+          </div>
+          <a class="scene-image stockroom-image" data-reveal="screen" href="project/img/stockroom-available-stock.webp">
+            <img src="project/img/stockroom-available-stock.webp" width="1280" height="950" loading="lazy" alt="Stockroom available stock screen with sample data" data-i18n-alt="showcase.stockroomAlt">
           </a>
-          <a href="https://www.linkedin.com/in/krittanon-museesut-7945a4311/" target="_blank" rel="noopener noreferrer" class="social-icon">
-            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn">
+        </div>
+      </section>
+
+      <section id="jod-jai" class="project-scene jod-scene" aria-labelledby="jod-title">
+        <div class="scene-inner jod-layout">
+          <div>
+            <p class="stage-kicker">Jod-Jai · จดใจ</p>
+            <h2 id="jod-title" data-reveal="heading" data-i18n="showcase.jodTitle">One receipt. One LINE chat.</h2>
+            <p class="scene-copy" data-i18n="showcase.jodCopy">Send a receipt, review the OCR result, and confirm the expense in LINE.</p>
+            <p class="exhibit-stack">Next.js · Supabase · LINE Messaging API · Tesseract.js</p>
+            <ol class="chat-sequence" aria-label="Jod-Jai">
+              <li data-chat-step data-i18n="showcase.chatSend">Send the receipt</li>
+              <li data-chat-step data-i18n="showcase.chatReview">Review ฿96.00 for dinner</li>
+              <li data-chat-step data-i18n="showcase.chatConfirm">Confirm and save</li>
+            </ol>
+            <div class="scene-actions">
+              <a class="scene-button scene-button-primary" href="https://jod-jai.vercel.app" data-i18n="projects.liveDemo">Live Demo</a>
+              <a class="scene-button" href="https://github.com/krittanonmss/Jod-Jai">GitHub</a>
+              <button class="scene-button" type="button" id="chat-replay" disabled data-i18n="showcase.replay">Replay</button>
+            </div>
+          </div>
+          <a class="scene-image jod-image" data-reveal="phone" href="project/img/jod-jai-chat.webp">
+            <img src="project/img/jod-jai-chat.webp" width="360" height="700" loading="lazy" alt="Example Jod-Jai LINE conversation" data-i18n-alt="showcase.jodAlt">
           </a>
-          <a href="https://line.me/ti/p/wY6jaiLyZp" target="_blank" rel="noopener noreferrer" class="social-icon">
-            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/line.svg" alt="LINE">
-          </a>
+        </div>
+      </section>
+    </div>
+
+    <section id="other-projects" class="portfolio-index" aria-labelledby="other-projects-title">
+      <div class="scene-inner">
+        <h2 id="other-projects-title" data-reveal="heading" data-i18n="projects.other" class="archive-title">Project Archive</h2>
+        <p id="project-status" role="status" hidden class="text-slate-600 dark:text-slate-300"></p>
+        <noscript><p>Enable JavaScript to view the project list. เปิด JavaScript เพื่อดูคลังผลงาน</p></noscript>
+        <div id="projects-container" class="archive-list" data-reveal="sequence"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-scene" aria-labelledby="skills-heading">
+      <div class="scene-inner">
+        <h2 id="skills-heading" data-reveal="heading" data-i18n="skills.title" class="archive-title">Skills &amp; Technologies</h2>
+        <div class="skill-groups">
+          <section class="skill-group" data-reveal="sequence" aria-labelledby="skill-group-1">
+            <h3 id="skill-group-1">Programming Languages</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/php-original.svg" width="36" height="36" alt="" loading="lazy"><span>PHP</span></li>
+              <li><img src="icon/tech/javascript-original.svg" width="36" height="36" alt="" loading="lazy"><span>JavaScript</span></li>
+              <li><img src="icon/tech/typescript-original.svg" width="36" height="36" alt="" loading="lazy"><span>TypeScript</span></li>
+              <li><img src="icon/tech/python-original.svg" width="36" height="36" alt="" loading="lazy"><span>Python</span></li>
+              <li><img src="icon/tech/java-original.svg" width="36" height="36" alt="" loading="lazy"><span>Java</span></li>
+              <li><img src="icon/tech/c-original.svg" width="36" height="36" alt="" loading="lazy"><span>C</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0zm0 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg><span>SQL</span></li>
+              <li><img src="icon/tech/css3-original.svg" width="36" height="36" alt="" loading="lazy"><span>CSS</span></li>
+            </ul>
+          </section>
+          <section class="skill-group" data-reveal="sequence" data-reveal-delay="1" aria-labelledby="skill-group-2">
+            <h3 id="skill-group-2">Tools &amp; Collaboration</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/git-original.svg" width="36" height="36" alt="" loading="lazy"><span>Git</span></li>
+              <li><img src="icon/tech/github-original.svg" width="36" height="36" alt="" loading="lazy"><span>GitHub</span></li>
+              <li><img src="icon/tech/linux-original.svg" width="36" height="36" alt="" loading="lazy"><span>Linux CLI</span></li>
+              <li><img src="icon/tech/vscode-original.svg" width="36" height="36" alt="" loading="lazy"><span>VS Code</span></li>
+              <li><img src="icon/tech/composer-original.svg" width="36" height="36" alt="" loading="lazy"><span>Composer</span></li>
+              <li><img src="icon/tech/vite-original.svg" width="36" height="36" alt="" loading="lazy"><span>Vite</span></li>
+              <li><img src="icon/tech/notion-original.svg" width="36" height="36" alt="" loading="lazy"><span>Notion</span></li>
+              <li><img src="icon/tech/jira-original.svg" width="36" height="36" alt="" loading="lazy"><span>Jira</span></li>
+            </ul>
+            <details class="skill-extra">
+              <summary data-i18n="skills.more">More tools</summary>
+              <p class="skill-other">npm · Webpack · XAMPP · Laravel Artisan · Tinker · Pail · phpMyAdmin · ts-node · tsx · Requirements Gathering · Workflow Design · API Contract · COCOMO II</p>
+            </details>
+          </section>
+          <section class="skill-group" data-reveal="sequence" aria-labelledby="skill-group-3">
+            <h3 id="skill-group-3">Frameworks &amp; Technologies</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/laravel-original.svg" width="36" height="36" alt="" loading="lazy"><span>Laravel</span></li>
+              <li><img src="icon/tech/react-original.svg" width="36" height="36" alt="" loading="lazy"><span>React</span></li>
+              <li><img src="icon/tech/nodejs-original.svg" width="36" height="36" alt="" loading="lazy"><span>Node.js</span></li>
+              <li><img src="icon/tech/nextjs-original.svg" width="36" height="36" alt="" loading="lazy"><span>Next.js</span></li>
+              <li><img src="icon/tech/nestjs-original.svg" width="36" height="36" alt="" loading="lazy"><span>NestJS</span></li>
+              <li><img src="icon/tailwind.png" width="36" height="36" alt="" loading="lazy"><span>TailwindCSS</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg><span>OpenAPI</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zm12 0h6v5h-6zM12 8v4m-6 4v-4h12v4"/></svg><span>LINE Messaging API</span></li>
+            </ul>
+            <details class="skill-extra">
+              <summary data-i18n="skills.more">More tools</summary>
+              <p class="skill-other">MySQL · HTML · Cloudflare · Azure · Blade · Axios · RxJS · REST API · Swagger · Stoplight Prism · Webhooks · TMD API · Tesseract.js · Sharp · jsQR · QRCode · Dompdf · PDF Export</p>
+            </details>
+          </section>
+          <section class="skill-group" data-reveal="sequence" data-reveal-delay="1" aria-labelledby="skill-group-4">
+            <h3 id="skill-group-4">Databases &amp; Data</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/postgresql-original.svg" width="36" height="36" alt="" loading="lazy"><span>PostgreSQL</span></li>
+              <li><img src="icon/tech/sqlite-original.svg" width="36" height="36" alt="" loading="lazy"><span>SQLite</span></li>
+              <li><img src="icon/tech/supabase-original.svg" width="36" height="36" alt="" loading="lazy"><span>Supabase</span></li>
+              <li><img src="icon/tech/mysql-original.svg" width="36" height="36" alt="" loading="lazy"><span>MySQL</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0zm0 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg><span>Express DBF</span></li>
+              <li><img src="icon/tech/json-original.svg" width="36" height="36" alt="" loading="lazy"><span>JSON</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg><span>XML</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 12h8m-8 4h8"/></svg><span>CSV</span></li>
+            </ul>
+          </section>
+          <section class="skill-group" data-reveal="sequence" aria-labelledby="skill-group-5">
+            <h3 id="skill-group-5">Testing &amp; Code Quality</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/jest-plain.svg" width="36" height="36" alt="" loading="lazy"><span>Jest</span></li>
+              <li><img src="icon/tech/php-original.svg" width="36" height="36" alt="" loading="lazy"><span>PHP / PHPUnit</span></li>
+              <li><img src="icon/tech/k6-original.svg" width="36" height="36" alt="" loading="lazy"><span>Grafana k6</span></li>
+              <li><img src="icon/tech/eslint-original.svg" width="36" height="36" alt="" loading="lazy"><span>ESLint</span></li>
+              <li><img src="icon/tech/sonarqube-original.svg" width="36" height="36" alt="" loading="lazy"><span>SonarQube</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 9h12M4 13h16M4 17h9M4 21h13"/></svg><span>Prettier</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v4H8zM8 5H5v16h14V5h-3m-8 9 3 3 5-6"/></svg><span>Stryker Mutator</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v4H8zM8 5H5v16h14V5h-3m-8 9 3 3 5-6"/></svg><span>Mockery</span></li>
+            </ul>
+            <details class="skill-extra">
+              <summary data-i18n="skills.more">More tools</summary>
+              <p class="skill-other">SonarScanner · Unit / Integration Testing · Test Coverage · Load Testing · Mutation Testing · Laravel Pint · TypeScript Type Checking · Zod · class-validator · class-transformer</p>
+            </details>
+          </section>
+          <section class="skill-group" data-reveal="sequence" data-reveal-delay="1" aria-labelledby="skill-group-6">
+            <h3 id="skill-group-6">Deployment &amp; Servers</h3>
+            <ul class="skill-highlights" role="list">
+              <li><img src="icon/tech/linux-original.svg" width="36" height="36" alt="" loading="lazy"><span>Ubuntu Server</span></li>
+              <li><img src="icon/tech/docker-original.svg" width="36" height="36" alt="" loading="lazy"><span>Docker</span></li>
+              <li><img src="icon/tech/vercel-original.svg" width="36" height="36" alt="" loading="lazy"><span>Vercel</span></li>
+              <li><img src="icon/tech/windows11-original.svg" width="36" height="36" alt="" loading="lazy"><span>Windows Server</span></li>
+              <li><img src="icon/tech/powershell-original.svg" width="36" height="36" alt="" loading="lazy"><span>PowerShell</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM6 9l3 3-3 3m6 0h5"/></svg><span>SSH</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zm12 0h6v5h-6zM12 8v4m-6 4v-4h12v4"/></svg><span>Tailscale</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4m-5 0h10"/></svg><span>RDP / Remmina</span></li>
+            </ul>
+            <details class="skill-extra">
+              <summary data-i18n="skills.more">More tools</summary>
+              <p class="skill-other">Linux Storage Mounts · Docker Compose · IIS · FastCGI · HTTPS / SSL · Database Backup · Queue Workers · Scheduler / Cron</p>
+            </details>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="closing-scene" aria-labelledby="closing-title">
+      <div class="scene-inner closing-inner">
+        <h2 id="closing-title" data-reveal="heading" data-i18n="contact.title" class="section-display">A system that fits your business</h2>
+        <p data-i18n="contact.subtitle" class="closing-copy">Choose MODU to get started quickly, or tell me what you need and we can design a system around it.</p>
+
+        <div class="offer-grid">
+          <article class="offer offer-modu" data-reveal="screen" aria-labelledby="offer-modu-title">
+            <div>
+              <h3 id="offer-modu-title">MODU</h3>
+              <p class="offer-lead" data-i18n="offer.modu.lead">Ready to use in 3–14 days</p>
+              <p class="offer-copy" data-i18n="offer.modu.copy">Start with a ready-made ERP and choose the modules your business needs. Add more as your needs grow. Setup time depends on the modules and configuration you choose.</p>
+            </div>
+            <div class="offer-actions">
+              <a class="scene-button scene-button-primary" href="mailto:krittanon.mss@gmail.com?subject=MODU%20demo%20request&amp;body=Hello%2C%20I%20would%20like%20to%20see%20a%20MODU%20demo.%0D%0A%0D%0ACompany%20or%20business%20type%3A%20%0D%0AModules%20I%20am%20interested%20in%3A%20%0D%0APreferred%20start%20date%3A%20" data-i18n="offer.modu.action">Request a MODU demo</a>
+              <a class="offer-proof" href="#showcase" data-i18n="offer.modu.proof">Explore MODU</a>
+            </div>
+          </article>
+          <article class="offer" data-reveal="screen" data-reveal-delay="1" aria-labelledby="offer-custom-title">
+            <div>
+              <h3 id="offer-custom-title">Custom ERP</h3>
+              <p class="offer-lead" data-i18n="offer.custom.lead">Designed specifically for your business</p>
+              <p class="offer-copy" data-i18n="offer.custom.copy">Tell me about the workflow, the systems you already use, and what you want to improve. We can define the scope and timeline before development starts.</p>
+            </div>
+            <div class="offer-actions">
+              <a class="scene-button scene-button-primary" href="mailto:krittanon.mss@gmail.com?subject=Custom%20system%20inquiry&amp;body=Hello%2C%20I%20would%20like%20to%20discuss%20a%20custom%20system.%0D%0A%0D%0AWorkflow%20I%20want%20to%20improve%3A%20%0D%0ACurrent%20tools%20or%20systems%3A%20%0D%0AExpected%20timeline%3A%20" data-i18n="offer.custom.action">Discuss a custom system</a>
+              <a class="offer-proof" href="#stockroom" data-i18n="offer.custom.proof">See a custom project</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="closing-contact" data-reveal="heading">
+          <p data-i18n="contact.direct">Prefer to chat or call?</p>
+          <div class="closing-links">
+            <a class="scene-button scene-button-primary" href="https://line.me/ti/p/wY6jaiLyZp" target="_blank" rel="noopener noreferrer" data-i18n="contact.line">Chat on LINE</a>
+            <a class="scene-button" href="tel:+66800010240">(+66) 80 001 0240</a>
+            <a class="scene-button" href="mailto:krittanon.mss@gmail.com">krittanon.mss@gmail.com</a>
+          </div>
+          <div class="closing-socials">
+            <a href="https://www.instagram.com/krittanon_m/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.linkedin.com/in/krittanon-museesut-7945a4311/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white px-4 py-8 text-center text-sm text-slate-500 dark:border-white/10 dark:bg-slate-950 dark:text-slate-400">
+  <footer class="closing-footer">
     <p data-i18n="footer.copyright">&copy; 2026 Krittanon Museesut. All rights reserved.</p>
   </footer>
 </body>

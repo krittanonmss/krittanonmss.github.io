@@ -17,28 +17,19 @@ const translations = {
     'nav.projects': 'Projects',
     'nav.contact': 'Contact',
 
-    'hero.badge': 'Portfolio',
     'hero.name': 'Krittanon Museesut',
-    'hero.role': 'Computer Science Student @ Kasetsart University',
+    'hero.role': 'ERP & Full-stack Developer · Computer Science, Kasetsart University',
     'hero.viewProjects': 'View Projects',
     'hero.github': 'GitHub',
 
-    'skills.badge': 'Skills',
     'skills.title': 'Skills & Technologies',
-    'skills.programming': 'Programming Languages',
-    'skills.tools': 'Tools & Collaboration',
-    'skills.frameworks': 'Frameworks & Technologies',
+    'skills.more': 'More tools',
 
-    'projects.badge': 'Projects',
-    'projects.title': 'Featured Projects',
     'projects.github': 'GitHub',
     'projects.liveDemo': 'Live Demo',
 
-    'contact.badge': 'Contact',
-    'contact.title': 'Get In Touch',
-    'contact.subtitle': 'Feel free to reach out for collaborations or just a friendly chat',
-    'contact.email': 'Email',
-    'contact.phone': 'Phone',
+    'contact.title': 'A system that fits your business',
+    'contact.subtitle': 'Choose MODU to get started quickly, or tell me what you need and we can design a system around it.',
 
     'footer.copyright': '© 2026 Krittanon Museesut. All rights reserved.'
   },
@@ -49,48 +40,123 @@ const translations = {
     'nav.projects': 'ผลงาน',
     'nav.contact': 'ติดต่อ',
 
-    'hero.badge': 'Portfolio',
     'hero.name': 'Krittanon Museesut',
-    'hero.role': 'นิสิตวิทยาการคอมพิวเตอร์ มหาวิทยาลัยเกษตรศาสตร์',
+    'hero.role': 'ERP & Full-stack Developer · นิสิตวิทยาการคอมพิวเตอร์ มหาวิทยาลัยเกษตรศาสตร์',
     'hero.viewProjects': 'ดูผลงาน',
     'hero.github': 'GitHub',
 
-    'skills.badge': 'ทักษะ',
-    'skills.title': 'ทักษะและเทคโนโลยี',
-    'skills.programming': 'Programming Languages',
-    'skills.tools': 'Tools & Collaboration',
-    'skills.frameworks': 'Frameworks & Technologies',
+    'skills.title': 'Skills & Technologies',
+    'skills.more': 'ดูเครื่องมือเพิ่มเติม',
 
-    'projects.badge': 'ผลงาน',
-    'projects.title': 'โปรเจกต์เด่น',
     'projects.github': 'GitHub',
-    'projects.liveDemo': 'ดูตัวอย่าง',
+    'projects.liveDemo': 'ดู Demo',
 
-    'contact.badge': 'ติดต่อ',
-    'contact.title': 'ติดต่อฉัน',
-    'contact.subtitle': 'สามารถติดต่อเพื่อพูดคุย ร่วมงาน หรือสอบถามเพิ่มเติมได้',
-    'contact.email': 'อีเมล',
-    'contact.phone': 'เบอร์โทร',
+    'contact.title': 'เลือกระบบที่เหมาะกับธุรกิจคุณ',
+    'contact.subtitle': 'เริ่มได้เร็วด้วย MODU หรือเล่าโจทย์แล้วออกแบบระบบให้เข้ากับวิธีทำงานของคุณ',
 
     'footer.copyright': '© 2026 Krittanon Museesut. All rights reserved.'
   }
 };
 
 Object.assign(translations.en, {
-  "hero.resume": "View Resume (PDF)",
-  "skills.data": "Databases & Data",
-  "skills.testing": "Testing & Code Quality",
-  "skills.deploy": "Deployment & Servers"
+  "nav.label": "Main navigation",
+  "nav.theme": "Toggle dark mode",
+  "nav.language": "Language",
+  "contact.direct": "Prefer to chat or call?",
+  "contact.line": "Chat on LINE",
+  "offer.modu.lead": "Ready to use in 3–14 days",
+  "offer.modu.copy": "Start with a ready-made ERP and choose the modules your business needs. Add more as your needs grow. Setup time depends on the modules and configuration you choose.",
+  "offer.modu.action": "Request a MODU demo",
+  "offer.modu.proof": "Explore MODU",
+  "offer.custom.lead": "Designed specifically for your business",
+  "offer.custom.copy": "Tell me about the workflow, the systems you already use, and what you want to improve. We can define the scope and timeline before development starts.",
+  "offer.custom.action": "Discuss a custom system",
+  "offer.custom.proof": "See a custom project",
+
+  "showcase.title": "Scan it in. See stock update.",
+  "showcase.copy": "MODU is a modular ERP. The demo shows one workflow from its warehouse module, from PDA scan to desktop stock balance.",
+  "showcase.desktopAlt": "MODUERP desktop warehouse screen with sample data",
+  "showcase.pdaAlt": "MODUERP warehouse PDA screen with sample data",
+  "showcase.product": "Cardboard box, M",
+  "showcase.onHand": "On hand",
+  "showcase.available": "Available",
+  "showcase.ready": "PDA ready",
+  "showcase.received": "Received +12",
+  "showcase.receive": "Receive 12 units",
+  "showcase.reset": "Reset",
+  "showcase.demo": "Interactive demo · Sample data",
+  "showcase.stockroomTitle": "What can we actually sell?",
+  "showcase.stockroomCopy": "Read stock from Express DBF, account for reservations and open sales orders, and see what’s available to sell.",
+  "showcase.reserved": "Express reservations",
+  "showcase.pending": "Open sales orders",
+  "showcase.sellable": "Available to sell",
+  "showcase.stockroomAlt": "Stockroom available stock screen with sample data",
+  "showcase.jodTitle": "One receipt. One LINE chat.",
+  "showcase.jodCopy": "Send a receipt, review the OCR result, and confirm the expense in LINE.",
+  "showcase.chatSend": "Send the receipt",
+  "showcase.chatReview": "Review ฿96.00 for dinner",
+  "showcase.chatConfirm": "Confirm and save",
+  "showcase.replay": "Replay",
+  "showcase.jodAlt": "Example Jod-Jai LINE conversation",
+  "hero.summary": "I design and build modular and custom ERP systems, web apps, and back-office tools, and deploy them to servers.",
+
+  "projects.other": "Project Archive",
+  "projects.openArchive": "Open the project archive",
+  "projects.error": "Could not load projects. Reload the page to try again.",
+  "hero.resume": "View Resume (PDF)"
 });
 Object.assign(translations.th, {
-  "hero.resume": "เปิดดูเรซูเม่ (PDF)",
-  "hero.name": "กฤตานน มุสีสุทธิ์",
-  "skills.data": "ฐานข้อมูลและข้อมูล",
-  "skills.testing": "การทดสอบและคุณภาพโค้ด",
-  "skills.deploy": "การติดตั้งและเซิร์ฟเวอร์"
+  "nav.label": "เมนูหลัก",
+  "nav.theme": "สลับโหมดมืด",
+  "nav.language": "เลือกภาษา",
+  "contact.direct": "ทักแชตหรือโทรคุยได้เลย",
+  "contact.line": "ทัก LINE",
+  "offer.modu.lead": "พร้อมใช้ใน 3–14 วัน",
+  "offer.modu.copy": "ERP สำเร็จรูปที่เลือกใช้เฉพาะโมดูลที่ธุรกิจต้องการ แล้วเพิ่มโมดูลได้เมื่อมีงานใหม่ ระยะติดตั้งขึ้นอยู่กับโมดูลและการตั้งค่าที่เลือก",
+  "offer.modu.action": "ขอดู Demo MODU",
+  "offer.modu.proof": "ลองใช้ตัวอย่าง MODU",
+  "offer.custom.lead": "ออกแบบเฉพาะธุรกิจของคุณ",
+  "offer.custom.copy": "เล่า Workflow ระบบที่ใช้อยู่ และสิ่งที่อยากปรับให้ดีขึ้น แล้วคุยกันเรื่องขอบเขตและระยะเวลาก่อนเริ่มพัฒนา",
+  "offer.custom.action": "คุยโจทย์ระบบ Custom",
+  "offer.custom.proof": "ดูตัวอย่างงาน Custom",
+
+  "showcase.title": "สแกนหน้างาน เห็นยอดเปลี่ยนในระบบ",
+  "showcase.copy": "MODU เป็น ERP แบบเลือกเพิ่มโมดูลได้ เดโมนี้โชว์ตัวอย่างจากโมดูลคลัง ตั้งแต่สแกนด้วย PDA ไปจนถึงดูยอดบนเดสก์ท็อป",
+  "showcase.desktopAlt": "หน้าสต็อก MODUERP บนเดสก์ท็อปพร้อมข้อมูลตัวอย่าง",
+  "showcase.pdaAlt": "หน้าสต็อก MODUERP บน PDA พร้อมข้อมูลตัวอย่าง",
+  "showcase.product": "กล่องกระดาษ ขนาด M",
+  "showcase.onHand": "คงเหลือ",
+  "showcase.available": "พร้อมใช้",
+  "showcase.ready": "PDA พร้อมรับสินค้า",
+  "showcase.received": "รับเข้า 12 ชิ้น",
+  "showcase.receive": "ลองรับสินค้า 12 ชิ้น",
+  "showcase.reset": "เริ่มใหม่",
+  "showcase.demo": "ลองเล่นได้ · ข้อมูลตัวอย่าง",
+  "showcase.stockroomTitle": "มีของพร้อมขายจริงเท่าไหร่?",
+  "showcase.stockroomCopy": "อ่านสต็อกจาก Express DBF แล้วหักยอดจองกับ SO ค้างส่ง เพื่อดูจำนวนที่พร้อมขายจริง",
+  "showcase.reserved": "จองใน Express",
+  "showcase.pending": "SO ค้างส่ง",
+  "showcase.sellable": "พร้อมขายจริง",
+  "showcase.stockroomAlt": "หน้าสต็อกพร้อมขาย Stockroom พร้อมข้อมูลตัวอย่าง",
+  "showcase.jodTitle": "ส่งสลิป จบในแชต LINE",
+  "showcase.jodCopy": "ส่งสลิปให้จดใจอ่านด้วย OCR ตรวจยอด แล้วกดยืนยันรายจ่ายได้ใน LINE",
+  "showcase.chatSend": "ส่งสลิป",
+  "showcase.chatReview": "ตรวจยอดค่าอาหาร ฿96.00",
+  "showcase.chatConfirm": "ยืนยันและบันทึก",
+  "showcase.replay": "เล่นซ้ำ",
+  "showcase.jodAlt": "ตัวอย่างแชต LINE ของ Jod-Jai",
+  "hero.summary": "รับออกแบบและพัฒนาระบบ ERP ตามโจทย์ธุรกิจ ทั้ง ERP แบบโมดูลและ Custom ERP รวมถึงเว็บแอป ระบบหลังบ้าน และการติดตั้งบนเซิร์ฟเวอร์",
+
+  "projects.other": "คลังผลงาน",
+  "projects.openArchive": "เปิดคลังผลงาน",
+  "projects.error": "โหลดผลงานไม่สำเร็จ ลองรีเฟรชหน้าเว็บอีกครั้ง",
+  "hero.resume": "ดู Resume (PDF)",
+  "hero.name": "กฤตานน มุสีสุทธิ์"
 });
 
-let currentLanguage = localStorage.getItem('language') || 'en';
+const savedLanguage = localStorage.getItem('language');
+let currentLanguage = savedLanguage === 'th' ? 'th' : 'en';
+const showcaseProjectIds = new Set([9, 1, 2]);
 let loadedProjects = [];
 
 function getLocalizedText(value) {
@@ -112,6 +178,7 @@ function updateThemeIcons() {
   if (!sunIcon || !moonIcon) return;
 
   const isDark = html.classList.contains('dark');
+  document.getElementById('theme-toggle')?.setAttribute('aria-pressed', String(isDark));
 
   if (isDark) {
     sunIcon.classList.remove('hidden');
@@ -122,81 +189,95 @@ function updateThemeIcons() {
   }
 }
 
+function setupSectionNavigation() {
+  const nav = document.querySelector('.site-nav');
+  const sections = Array.from(nav.querySelectorAll('.site-nav-link'), (link) => ({
+    link,
+    section: document.getElementById(link.hash.slice(1))
+  })).filter(({ section }) => section);
+  let scheduled = false;
+  let activeLink;
+
+  function update() {
+    scheduled = false;
+    const marker = nav.offsetHeight + 20;
+    const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= html.scrollHeight - 2;
+    const active = atBottom
+      ? sections.at(-1)
+      : sections.findLast(({ section }) => section.getBoundingClientRect().top <= marker) ?? sections[0];
+    if (active?.link === activeLink) return;
+
+    activeLink?.removeAttribute('aria-current');
+    if (!activeLink) sections.forEach(({ link }) => link.removeAttribute('aria-current'));
+    activeLink = active?.link;
+    activeLink?.setAttribute('aria-current', 'location');
+  }
+
+  function queueUpdate() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(update);
+  }
+
+  window.addEventListener('scroll', queueUpdate, { passive: true });
+  window.addEventListener('resize', queueUpdate);
+  window.addEventListener('hashchange', queueUpdate);
+  queueUpdate();
+}
+
 function updateLanguageButtons(language) {
   const languageButtons = document.querySelectorAll('.language-button');
 
   languageButtons.forEach((button) => {
     const isActive = button.dataset.language === language;
-
-    button.classList.toggle('bg-slate-950', isActive);
-    button.classList.toggle('text-white', isActive);
-    button.classList.toggle('dark:bg-white', isActive);
-    button.classList.toggle('dark:text-slate-950', isActive);
+    button.setAttribute('aria-pressed', String(isActive));
   });
 }
 
 function renderProjects() {
-  const container = document.getElementById('projects-container');
+  const list = document.getElementById('projects-container');
+  list.replaceChildren();
 
-  if (!container) return;
+  for (const project of loadedProjects) {
+    if (showcaseProjectIds.has(project.id)) continue;
 
-  container.innerHTML = '';
+    const row = document.createElement('article');
+    row.className = 'archive-row';
+    row.id = `project-${project.id}`;
 
-  loadedProjects.forEach((project) => {
-    const card = document.createElement('article');
-    card.className = 'flex min-h-[374px] min-w-[280px] max-w-[320px] flex-none flex-col rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-white/[0.04]';
-
+    const meta = document.createElement('div');
     const title = document.createElement('h3');
-    title.className = 'text-lg font-bold text-slate-950 dark:text-white';
     title.textContent = getLocalizedText(project.title);
+    const capability = document.createElement('p');
+    capability.className = 'archive-capability';
+    capability.textContent = getLocalizedText(project.capability);
+    meta.append(title, capability);
 
+    const details = document.createElement('div');
     const description = document.createElement('p');
-    description.className = 'mt-3 text-sm leading-6 text-slate-500 dark:text-slate-400';
     description.textContent = getLocalizedText(project.description);
-
-    const bottom = document.createElement('div');
-    bottom.className = 'mt-auto pt-5';
-
-    const tech = document.createElement('p');
-    tech.className = 'text-xs font-medium uppercase tracking-wide text-blue-600 dark:text-blue-300';
-    tech.textContent = Array.isArray(project.techStack) ? project.techStack.join(', ') : '';
+    const stack = document.createElement('p');
+    stack.className = 'archive-stack';
+    stack.textContent = project.techStack.join(' · ');
+    details.append(description, stack);
 
     const links = document.createElement('div');
-    links.className = 'mt-5 flex flex-wrap gap-2';
-
-    if (project.github) {
-      const githubLink = document.createElement('a');
-      githubLink.href = project.github;
-      githubLink.target = '_blank';
-      githubLink.rel = 'noopener noreferrer';
-      githubLink.dataset.projectLink = 'github';
-      githubLink.className = 'rounded-xl bg-slate-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200';
-      githubLink.textContent = translations[currentLanguage]['projects.github'];
-
-      links.appendChild(githubLink);
+    links.className = 'archive-links';
+    for (const [url, key] of [[project.github, 'projects.github'], [project.liveDemo, 'projects.liveDemo']]) {
+      if (!url) continue;
+      const link = document.createElement('a');
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = translations[currentLanguage][key];
+      link.setAttribute('aria-label', `${link.textContent} — ${title.textContent}`);
+      links.appendChild(link);
     }
 
-    if (project.liveDemo) {
-      const demoLink = document.createElement('a');
-      demoLink.href = project.liveDemo;
-      demoLink.target = '_blank';
-      demoLink.rel = 'noopener noreferrer';
-      demoLink.dataset.projectLink = 'liveDemo';
-      demoLink.className = 'rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-white/10 dark:text-white dark:hover:bg-white/10';
-      demoLink.textContent = translations[currentLanguage]['projects.liveDemo'];
-
-      links.appendChild(demoLink);
-    }
-
-    bottom.appendChild(tech);
-    bottom.appendChild(links);
-
-    card.appendChild(title);
-    card.appendChild(description);
-    card.appendChild(bottom);
-
-    container.appendChild(card);
-  });
+    if (links.childElementCount) details.appendChild(links);
+    row.append(meta, details);
+    list.appendChild(row);
+  }
 }
 
 function setLanguage(language) {
@@ -216,24 +297,22 @@ function setLanguage(language) {
     }
   });
 
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    element.alt = translations[language][element.dataset.i18nAlt];
+  });
+
+  document.querySelectorAll('[data-i18n-label]').forEach((element) => {
+    element.setAttribute('aria-label', translations[language][element.dataset.i18nLabel]);
+  });
+
   updateLanguageButtons(language);
   renderProjects();
-}
-
-function scrollToBlock(id) {
-  const element = document.getElementById(id);
-
-  if (element) {
-    element.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start'
-    });
-  }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
   updateThemeIcons();
   setLanguage(currentLanguage);
+  setupSectionNavigation();
 
   const themeToggle = document.getElementById('theme-toggle');
 
@@ -257,132 +336,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  const viewProjectsButton = document.getElementById('view-projects-button');
-
-  if (viewProjectsButton) {
-    viewProjectsButton.addEventListener('click', () => {
-      scrollToBlock('projects');
-    });
-  }
-
-  const githubButton = document.getElementById('github-button');
-
-  if (githubButton) {
-    githubButton.addEventListener('click', () => {
-      window.open('https://github.com/krittanonmss', '_blank', 'noopener,noreferrer');
-    });
-  }
-
-  const navLinks = document.querySelectorAll('nav a[href^="#"]');
-
-  navLinks.forEach((link) => {
-    link.addEventListener('click', function (e) {
-      e.preventDefault();
-
-      const targetId = this.getAttribute('href').substring(1);
-      scrollToBlock(targetId);
-    });
-  });
-
-  const skillItems = document.querySelectorAll('.skill-item');
-
-  skillItems.forEach((item) => {
-    item.className = 'skill-item flex min-h-32 flex-col items-center justify-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-center text-sm font-medium text-slate-700 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:border-white/10 dark:bg-slate-950/40 dark:text-slate-200 dark:hover:bg-white/10';
-
-    const image = item.querySelector('img');
-
-    if (image) {
-      image.classList.add('h-9', 'w-9', 'object-contain', 'rounded-md', 'dark:bg-white', 'dark:p-1');
-    }
-  });
-
-  const socialIcons = document.querySelectorAll('.social-icon');
-
-  socialIcons.forEach((item) => {
-    item.className = 'social-icon inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:border-white/10 dark:bg-white/10 dark:hover:bg-white/15';
-
-    const image = item.querySelector('img');
-
-    if (image) {
-      image.classList.add('h-5', 'w-5', 'dark:invert');
-    }
-  });
-
-  fetch('projects.json')
-    .then((res) => res.json())
-    .then((projects) => {
-      loadedProjects = projects;
-      renderProjects();
-    })
-    .catch((err) => console.error(err));
-
-  const carousel = document.getElementById('projects-container');
-
-  if (!carousel) return;
-
-  let isDown = false;
-  let startX = 0;
-  let scrollLeft = 0;
-
-  carousel.addEventListener('mousedown', (e) => {
-    isDown = true;
-    startX = e.pageX - carousel.offsetLeft;
-    scrollLeft = carousel.scrollLeft;
-  });
-
-  carousel.addEventListener('mouseleave', () => {
-    isDown = false;
-  });
-
-  carousel.addEventListener('mouseup', () => {
-    isDown = false;
-  });
-
-  carousel.addEventListener('mousemove', (e) => {
-    if (!isDown) return;
-
-    e.preventDefault();
-
-    const x = e.pageX - carousel.offsetLeft;
-    const walk = (x - startX) * 2;
-
-    carousel.scrollLeft = scrollLeft - walk;
-  });
-
-  carousel.addEventListener('touchstart', (e) => {
-    startX = e.touches[0].pageX - carousel.offsetLeft;
-    scrollLeft = carousel.scrollLeft;
-  });
-
-  carousel.addEventListener('touchmove', (e) => {
-    const x = e.touches[0].pageX - carousel.offsetLeft;
-    const walk = (x - startX) * 2;
-
-    carousel.scrollLeft = scrollLeft - walk;
-  });
-
-  const prevBtn = document.querySelector('.carousel-btn.prev');
-  const nextBtn = document.querySelector('.carousel-btn.next');
-
-  const cardWidth = 336;
-
-  if (prevBtn) {
-    prevBtn.addEventListener('click', () => {
-      carousel.scrollBy({
-        left: -cardWidth,
-        behavior: 'smooth'
-      });
-    });
-  }
-
-  if (nextBtn) {
-    nextBtn.addEventListener('click', () => {
-      carousel.scrollBy({
-        left: cardWidth,
-        behavior: 'smooth'
-      });
-    });
+  if (typeof portfolioProjects !== 'undefined' && Array.isArray(portfolioProjects) && portfolioProjects.length > 0) {
+    loadedProjects = portfolioProjects;
+    renderProjects();
+  } else {
+    const status = document.getElementById('project-status');
+    status.dataset.i18n = 'projects.error';
+    status.textContent = translations[currentLanguage]['projects.error'];
+    status.hidden = false;
   }
 });
-
-
