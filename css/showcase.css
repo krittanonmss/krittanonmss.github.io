@@ -581,3 +581,113 @@ main :is(section[id], .archive-row[id], #stock-stage, #projects) {
   .creator-motion { min-height: auto; }
   .creator-motion .creator-stage { position: static; }
 }
+
+.floating-contact {
+  position: fixed;
+  right: calc(1rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+}
+
+.floating-contact summary,
+.floating-contact-links a {
+  display: grid;
+  box-sizing: border-box;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 28%);
+}
+
+.floating-contact summary {
+  position: relative;
+  z-index: 1;
+  background: #bddaff;
+  color: #081a39;
+  border: 1px solid #527ec3;
+  cursor: pointer;
+  list-style: none;
+}
+
+.floating-contact summary::-webkit-details-marker { display: none; }
+
+.floating-contact-links {
+  position: absolute;
+  right: 50%;
+  translate: 50%;
+  bottom: calc(100% + .625rem);
+  display: none;
+  gap: .5rem;
+}
+
+.floating-contact[open] .floating-contact-links { display: grid; }
+
+.floating-contact-links a {
+  color: #fff;
+}
+
+.floating-contact-line { background: #087838; }
+.floating-contact-phone { background: #1d4ed8; }
+.floating-contact-email { background: #b42318; }
+
+.floating-contact :is(summary, a):focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #1f2937;
+}
+
+.floating-contact svg {
+  width: 2.25rem;
+  height: 2.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.floating-contact summary svg { grid-area: 1 / 1; }
+
+.floating-contact-close-icon {
+  opacity: 0;
+  transform: rotate(-30deg) scale(.9);
+}
+
+.floating-contact[open]:not([data-closing]) .floating-contact-chat-icon {
+  opacity: 0;
+  transform: rotate(30deg) scale(.9);
+}
+
+.floating-contact[open]:not([data-closing]) .floating-contact-close-icon {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .floating-contact summary {
+    transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  }
+  .floating-contact summary:active { transform: scale(.96); }
+  .floating-contact summary svg {
+    transition: opacity 260ms ease-in-out, transform 260ms ease-in-out;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .floating-contact-links a {
+    transition: translate 200ms ease-out, box-shadow 200ms ease-out;
+  }
+
+  .floating-contact summary:hover:not(:active) {
+    transform: translateY(-3px);
+  }
+
+  .floating-contact-links a:hover {
+    translate: 0 -3px;
+  }
+
+  .floating-contact :is(summary, a):hover:not(:focus-visible) {
+    box-shadow: 0 7px 18px rgb(0 0 0 / 34%);
+  }
+}

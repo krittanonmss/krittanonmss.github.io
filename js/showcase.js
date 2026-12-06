@@ -122,3 +122,61 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+const floatingContact = document.querySelector('.floating-contact');
+if (floatingContact && typeof Element.prototype.animate === 'function') {
+  const trigger = floatingContact.querySelector('summary');
+  const channels = floatingContact.querySelector('.floating-contact-links');
+  const links = Array.from(channels.querySelectorAll('a'));
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let expanded = floatingContact.open;
+  let activeAnimations = [];
+
+  function settleContact() {
+    floatingContact.open = expanded;
+    floatingContact.removeAttribute('data-closing');
+    channels.inert = !expanded;
+    for (const animation of activeAnimations) animation.cancel();
+    activeAnimations = [];
+  }
+
+  trigger.addEventListener('click', (event) => {
+    event.preventDefault();
+    expanded = !expanded;
+    floatingContact.toggleAttribute('data-closing', !expanded);
+    if (reducedMotion.matches) {
+      settleContact();
+      return;
+    }
+
+    const wasOpen = floatingContact.open;
+    const interrupting = activeAnimations.length > 0;
+    const currentTops = wasOpen ? links.map((link) => link.getBoundingClientRect().top) : [];
+    for (const animation of activeAnimations) animation.cancel();
+
+    floatingContact.open = true;
+    channels.inert = !expanded;
+    const launcherTop = floatingContact.getBoundingClientRect().top;
+    const restingTops = links.map((link) => link.getBoundingClientRect().top);
+
+    const animations = links.map((link, index) => {
+      const restingTop = restingTops[index];
+      const from = (wasOpen ? currentTops[index] : launcherTop) - restingTop;
+      const to = expanded ? 0 : launcherTop - restingTop;
+      const order = expanded ? links.length - 1 - index : index;
+      return link.animate(
+        [{ transform: `translateY(${from}px)` }, { transform: `translateY(${to}px)` }],
+        { duration: 300, delay: interrupting ? 0 : order * 75, easing: 'ease-out', fill: 'both' }
+      );
+    });
+
+    activeAnimations = animations;
+    Promise.allSettled(animations.map((animation) => animation.finished)).then(() => {
+      if (activeAnimations === animations) settleContact();
+    });
+  });
+
+  reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) settleContact();
+  });
+}
